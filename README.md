@@ -41,9 +41,7 @@
 品詞情報を持たないただの単語登録になります。
 また、GboardへのインポートはテキストファイルそのものではなくZIP圧縮
 したファイルを使うため、`players_overseas_gboard.zip` /
-`players_all_gboard.zip`も同梱しています(`.txt`は内容確認用です)。
-なおこのZIPインポートの形式はGoogle公式のドキュメントが見当たらず、
-コミュニティでの実例に基づくものです。
+`players_all_gboard.zip`も同梱しています。
 
 ## インストール方法
 
@@ -61,7 +59,7 @@
 
 1. タスクトレイのGoogle日本語入力アイコンを右クリックして「辞書ツール」を開く
 2. 「管理」メニューから「新規辞書にインポート」を選ぶ
-3. 「参照」で `players_all_googleime.txt`(または `players_overseas_googleime.txt`)を選択
+3.  `players_all_googleime.txt`(または `players_overseas_googleime.txt`)を選択
 4. 文字コードは「UTF-8」、形式は「Google 日本語入力」を選ぶ
 5. 辞書名(例: サッカー選手)を入力して「インポート」
 
@@ -82,9 +80,8 @@ Android版Gboardの個人辞書(ユーザー辞書)へのインポート手順�
 1. `players_all_gboard.zip`(または `players_overseas_gboard.zip`)を
    ダウンロードする
 2. Gboardの設定 →「単語リスト」→「日本語」を開く
-3. 右上の「︙」から「インポート」を選び、ダウンロードした`.zip`ファイルを選択する
-4. 取り込みが終わるまで待つ(件数が多い場合、画面が止まって見えることが
-   あります)
+3. 右上の「︙」から「インポート」を選び、ダウンロードした`.zip`ファイルを選択
+4. 取り込みが終わるまで待つ
 
 ## データ出典
 
