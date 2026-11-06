@@ -59,7 +59,7 @@
 
 1. タスクトレイのGoogle日本語入力アイコンを右クリックして「辞書ツール」を開く
 2. 「管理」メニューから「新規辞書にインポート」を選ぶ
-3.  `players_all_googleime.txt`(または `players_overseas_googleime.txt`)を選択
+3. `players_all_googleime.txt`(または `players_overseas_googleime.txt`)を選択
 4. 文字コードは「UTF-8」、形式は「Google 日本語入力」を選ぶ
 5. 辞書名(例: サッカー選手)を入力して「インポート」
 
